@@ -1,0 +1,100 @@
+{
+    "name": "Ahmed Tofaha",
+    "title": "Tech Lead & Backend Developer",
+    "bio": "I am a passionate Tech Lead and Backend Developer with over 7 years of experience in building scalable, high-performance applications using Laravel, Golang, and PHP. I specialize in architectural design, team leadership, and delivering robust backend solutions.",
+    "githubUsername": "ahmedtofaha10",
+    "social": {
+        "github": "https://github.com/ahmedtofaha10",
+        "linkedin": "https://linkedin.com/in/ahmedtofaha",
+        "x": "https://x.com/ahmedtofaha",
+        "upwork": "https://www.upwork.com/freelancers/ahmedtofaha",
+        "email": "mailto:ahmed@example.com"
+    },
+    "resumeUrl": "/resume.pdf",
+    "skills": [
+        "Laravel",
+        "Go",
+        "PHP",
+        "Node.js",
+        "Python",
+        "gRPC",
+        "REST APIs",
+        "React",
+        "Vue.js",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Docker",
+        "AWS",
+        "MySQL",
+        "PostgreSQL",
+        "Redis",
+        "Git"
+    ],
+    "experience": [
+        {
+            "id": 1,
+            "role": "Tech Lead",
+            "company": "Tech Solutions Inc.",
+            "period": "2021 - Present",
+            "description": "Leading a team of 10+ developers, architecting microservices with Golang, and optimizing legacy PHP systems."
+        },
+        {
+            "id": 2,
+            "role": "Senior Backend Developer",
+            "company": "Creative Agency",
+            "period": "2018 - 2021",
+            "description": "Developed high-traffic APIs using Laravel and managed AWS infrastructure."
+        },
+        {
+            "id": 3,
+            "role": "Backend Developer",
+            "company": "StartUp Hub",
+            "period": "2016 - 2018",
+            "description": "Built MVP products using PHP and MySQL, focusing on rapid iteration and deployment."
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "E-Commerce Platform",
+            "description": "A high-scale e-commerce backend built with Golang and gRPC, handling 10k+ concurrent users.",
+            "tech": [
+                "Golang",
+                "gRPC",
+                "PostgreSQL",
+                "Docker"
+            ],
+            "link": "#"
+        },
+        {
+            "id": 2,
+            "title": "SaaS Management System",
+            "description": "A comprehensive management dashboard for SaaS businesses, built with Laravel and Vue.js.",
+            "tech": [
+                "Laravel",
+                "Vue.js",
+                "MySQL",
+                "Redis"
+            ],
+            "link": "#"
+        },
+        {
+            "id": 3,
+            "title": "Real-time Chat Service",
+            "description": "A scalable chat service using Go and WebSockets for real-time communication.",
+            "tech": [
+                "Golang",
+                "WebSockets",
+                "Redis"
+            ],
+            "link": "#"
+        }
+    ],
+    "contact": {
+        "email": "ahmed@example.com",
+        "phone": "+1234567890",
+        "location": "Cairo, Egypt"
+    }
+}
