@@ -3,13 +3,16 @@ import profile from '../data/profile.json';
 import {
     SiLaravel, SiGo, SiPhp, SiNodedotjs, SiPython,
     SiReact, SiVuedotjs, SiJavascript, SiHtml5, SiCss3, SiTailwindcss,
-    SiDocker, SiMysql, SiPostgresql, SiRedis, SiGit
+    SiDocker, SiMysql, SiPostgresql, SiRedis, SiGit,
+    SiSymfony, SiLivewire, SiAlpinedotjs, SiKubernetes,
+    SiTensorflow, SiLinux, SiGooglecloud
 } from 'react-icons/si';
-import { FaServer, FaNetworkWired, FaAws } from 'react-icons/fa';
+import { FaServer, FaNetworkWired, FaAws, FaCode, FaBrain } from 'react-icons/fa';
 
 const iconMap = {
     "Laravel": SiLaravel,
     "Go": SiGo,
+    "Go (Golang)": SiGo,
     "PHP": SiPhp,
     "Node.js": SiNodedotjs,
     "Python": SiPython,
@@ -25,8 +28,17 @@ const iconMap = {
     "PostgreSQL": SiPostgresql,
     "Redis": SiRedis,
     "Git": SiGit,
-    "gRPC": FaNetworkWired, // Fallback/Generic
-    "REST APIs": FaServer     // Fallback/Generic
+    "gRPC": FaNetworkWired,
+    "REST APIs": FaServer,
+    "Symfony": SiSymfony,
+    "Livewire": SiLivewire,
+    "Alpine.js": SiAlpinedotjs,
+    "Kubernetes": SiKubernetes,
+    "Google Cloud AI": SiGooglecloud,
+    "Vertex AI": FaBrain,
+    "TensorFlow": SiTensorflow,
+    "Linux": SiLinux,
+    "TDD/DDD": FaCode
 };
 
 const Skills = () => {

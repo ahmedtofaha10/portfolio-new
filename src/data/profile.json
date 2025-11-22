@@ -1,93 +1,113 @@
 {
     "name": "Ahmed Tofaha",
     "title": "Tech Lead & Backend Developer",
-    "bio": "I am a passionate Tech Lead and Backend Developer with over 7 years of experience in building scalable, high-performance applications using Laravel, Golang, and PHP. I specialize in architectural design, team leadership, and delivering robust backend solutions.",
+    "bio": "I am a passionate Tech Lead and Backend Developer with extensive experience in building scalable, high-performance applications. My expertise spans architectural design, team leadership, and delivering robust backend solutions using Laravel, Golang, and Python. I have a strong background in ERP systems, SaaS platforms, and AI integration.",
     "githubUsername": "ahmedtofaha10",
     "social": {
         "github": "https://github.com/ahmedtofaha10",
-        "linkedin": "https://linkedin.com/in/ahmedtofaha",
-        "x": "https://x.com/ahmedtofaha",
-        "upwork": "https://www.upwork.com/freelancers/ahmedtofaha",
-        "email": "mailto:ahmed@example.com"
+        "linkedin": "https://linkedin.com/in/ahmed-ibrahim-a42bab1a3",
+        "x": "https://x.com/the_tofaha",
+        "upwork": "https://www.upwork.com/freelancers/~015c793bf072af491d",
+        "email": "mailto:ahmedtofaha999@gmail.com"
     },
     "resumeUrl": "/resume.pdf",
     "skills": [
         "Laravel",
         "Go",
         "PHP",
-        "Node.js",
         "Python",
-        "gRPC",
-        "REST APIs",
+        "Symfony",
+        "Node.js",
         "React",
         "Vue.js",
-        "JavaScript",
-        "HTML5",
-        "CSS3",
-        "Tailwind CSS",
+        "Livewire",
+        "Alpine.js",
         "Docker",
+        "Kubernetes",
         "AWS",
+        "Google Cloud AI",
+        "Vertex AI",
+        "TensorFlow",
         "MySQL",
         "PostgreSQL",
         "Redis",
-        "Git"
+        "Git",
+        "Linux",
+        "TDD/DDD"
     ],
     "experience": [
         {
-            "id": 1,
+            "id": 0,
             "role": "Tech Lead",
-            "company": "Tech Solutions Inc.",
-            "period": "2021 - Present",
-            "description": "Leading a team of 10+ developers, architecting microservices with Golang, and optimizing legacy PHP systems."
+            "company": "Esnad Tech",
+            "period": "Aug 2025 - Present",
+            "description": "Leading a high-performing team of 10 developers. Spearheading architectural decisions, driving technical excellence, and mentoring team members to deliver scalable software solutions."
+        },
+        {
+            "id": 1,
+            "role": "Backend Tech Lead / System Analyst",
+            "company": "Dot. Company",
+            "period": "Aug 2023 - Aug 2025",
+            "description": "Led the development of a comprehensive ERP SaaS system (POS, Inventory, HR, Accounting). Implemented microservices, DDD, and SOLID principles. Tech: PHP, Laravel, Symfony, Golang."
         },
         {
             "id": 2,
-            "role": "Senior Backend Developer",
-            "company": "Creative Agency",
-            "period": "2018 - 2021",
-            "description": "Developed high-traffic APIs using Laravel and managed AWS infrastructure."
+            "role": "Backend Developer / Data Scientist",
+            "company": "Openfair Inc",
+            "period": "Aug 2024 - Dec 2024",
+            "description": "Worked on Google Cloud AI tools (Vertex AI, TensorFlow). Deployed search and personalization engines. Used Python for AI and Golang for cloud operations."
         },
         {
             "id": 3,
-            "role": "Backend Developer",
-            "company": "StartUp Hub",
-            "period": "2016 - 2018",
-            "description": "Built MVP products using PHP and MySQL, focusing on rapid iteration and deployment."
+            "role": "Software Development Team Lead",
+            "company": "Almusand | Fatoorah",
+            "period": "Jun 2022 - Aug 2023",
+            "description": "Led development of Fatoorah.sa and CoreApp ERP. Managed remote teams, conducted code reviews, and integrated payment gateways. Tech: Laravel, Symfony, React."
+        },
+        {
+            "id": 4,
+            "role": "Back-End Developer",
+            "company": "Const Tech",
+            "period": "July 2019 - Jun 2022",
+            "description": "Developed various web applications including tourism booking, classifieds, and social platforms. Tech: PHP, Laravel, Vue.js, MySQL."
         }
     ],
     "projects": [
         {
             "id": 1,
-            "title": "E-Commerce Platform",
-            "description": "A high-scale e-commerce backend built with Golang and gRPC, handling 10k+ concurrent users.",
+            "title": "Dot System ERP",
+            "description": "A super SaaS ERP system serving multiple owners with subsystems for POS, Inventory, Menu, Accounting, and HR.",
             "tech": [
+                "Laravel",
+                "Symfony",
                 "Golang",
-                "gRPC",
-                "PostgreSQL",
-                "Docker"
+                "Microservices",
+                "DDD"
             ],
             "link": "#"
         },
         {
             "id": 2,
-            "title": "SaaS Management System",
-            "description": "A comprehensive management dashboard for SaaS businesses, built with Laravel and Vue.js.",
+            "title": "Fatoorah.sa",
+            "description": "A cloud-based invoicing and payment platform for businesses in Saudi Arabia.",
             "tech": [
                 "Laravel",
-                "Vue.js",
+                "React",
                 "MySQL",
-                "Redis"
+                "Payment Gateways"
             ],
-            "link": "#"
+            "link": "https://fatoorah.sa/"
         },
         {
             "id": 3,
-            "title": "Real-time Chat Service",
-            "description": "A scalable chat service using Go and WebSockets for real-time communication.",
+            "title": "Openfair AI Engine",
+            "description": "Search and Personalization Engine utilizing Google Cloud Vertex AI and TensorFlow.",
             "tech": [
-                "Golang",
-                "WebSockets",
-                "Redis"
+                "Python",
+                "Vertex AI",
+                "TensorFlow",
+                "BigQuery",
+                "Golang"
             ],
             "link": "#"
         }
